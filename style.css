@@ -556,3 +556,263 @@ h2.section-title {
 }
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =====================================
+   Методичні матеріали ЗФПО
+   ===================================== */
+
+.zfpo-resources {
+  max-width: 950px;
+  margin: 25px auto;
+  padding: 0 20px;
+  line-height: 1.7;
+}
+
+.zfpo-resources * {
+  box-sizing: border-box;
+}
+
+/* Заголовок каталогу */
+
+.zfpo-resources .zfpo-catalog-title {
+  font-size: 26px;
+  text-align: center;
+  margin: 20px 0;
+  font-weight: bold;
+}
+
+/* Назва спеціальності */
+
+.zfpo-resources .zfpo-specialty {
+  font-size: 18px;
+  text-align: center;
+  margin: 15px 0 20px;
+}
+
+/* Вступ */
+
+.zfpo-resources .zfpo-intro {
+  font-size: 17px;
+  text-align: justify;
+  margin-bottom: 30px;
+}
+
+/* Блок цифрового ресурсу */
+
+.zfpo-resources .zfpo-item {
+  padding: 28px 0 35px;
+  border-bottom: 1px solid #c9b69d;
+  margin-bottom: 15px;
+}
+
+.zfpo-resources .zfpo-item:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+}
+
+/* Назва програми */
+
+.zfpo-resources .zfpo-item h3 {
+  font-size: 23px;
+  text-align: center;
+  font-weight: bold;
+  margin: 0 0 22px;
+}
+
+/* Контейнер логотипу */
+
+.zfpo-resources .zfpo-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 310px;
+  max-width: 100%;
+  height: 200px;
+  margin: 0 auto 25px;
+  padding: 20px;
+  background: #ffffff;
+  border: 2px solid #94734c;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.16);
+  transition: transform 0.25s ease,
+              box-shadow 0.25s ease;
+}
+
+.zfpo-resources .zfpo-logo:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 7px 15px rgba(0, 0, 0, 0.22);
+}
+
+.zfpo-resources .zfpo-logo a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  text-decoration: none;
+}
+
+/* Зображення логотипу */
+
+.zfpo-resources .zfpo-visual {
+  display: block;
+  width: 100%;
+  height: 150px;
+  max-width: 100%;
+  object-fit: contain;
+  margin: 0 auto;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+/* Опис цифрового ресурсу */
+
+.zfpo-resources .zfpo-item p {
+  font-size: 17px;
+  text-align: justify;
+  line-height: 1.7;
+  margin: 12px 0;
+}
+
+.zfpo-resources .zfpo-type {
+  font-weight: bold;
+}
+
+/* Посилання на ресурс */
+
+.zfpo-resources .zfpo-link {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin: 22px auto 0;
+  padding: 10px 24px;
+  color: #ffffff;
+  background-color: #94734c;
+  border-radius: 6px;
+  text-align: center;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: bold;
+  overflow-wrap: anywhere;
+  transition: background-color 0.25s ease,
+              transform 0.25s ease;
+}
+
+.zfpo-resources .zfpo-link:hover {
+  background-color: #735637;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* Адаптація для планшетів */
+
+@media (max-width: 768px) {
+
+  .zfpo-resources {
+    padding: 0 12px;
+  }
+
+  .zfpo-resources .zfpo-catalog-title {
+    font-size: 23px;
+  }
+
+  .zfpo-resources .zfpo-item h3 {
+    font-size: 21px;
+  }
+
+  .zfpo-resources .zfpo-logo {
+    width: 270px;
+    height: 180px;
+  }
+
+  .zfpo-resources .zfpo-visual {
+    height: 135px;
+  }
+
+  .zfpo-resources .zfpo-item p {
+    font-size: 16px;
+  }
+
+}
+
+/* Адаптація для телефонів */
+
+@media (max-width: 480px) {
+
+  .zfpo-resources {
+    padding: 0 8px;
+    margin: 15px auto;
+  }
+
+  .zfpo-resources .zfpo-catalog-title {
+    font-size: 21px;
+  }
+
+  .zfpo-resources .zfpo-specialty {
+    font-size: 16px;
+  }
+
+  .zfpo-resources .zfpo-intro {
+    font-size: 16px;
+    text-align: left;
+  }
+
+  .zfpo-resources .zfpo-item {
+    padding: 20px 0 25px;
+  }
+
+  .zfpo-resources .zfpo-item h3 {
+    font-size: 20px;
+  }
+
+  .zfpo-resources .zfpo-logo {
+    width: 230px;
+    height: 160px;
+    padding: 15px;
+  }
+
+  .zfpo-resources .zfpo-visual {
+    height: 120px;
+  }
+
+  .zfpo-resources .zfpo-item p {
+    text-align: left;
+    font-size: 16px;
+  }
+
+  .zfpo-resources .zfpo-link {
+    font-size: 15px;
+    padding: 10px 16px;
+  }
+
+}
+
+
