@@ -816,3 +816,21 @@ h2.section-title {
 }
 
 
+/* Кнопки переходу в стилі основного сайту */
+
+.zfpo-resources .zfpo-link {
+  background-color: #0b3d91;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background-color 0.3s ease,
+              transform 0.2s ease;
+}
+
+.zfpo-resources .zfpo-link:hover {
+  background-color: #1356c5;
+  color: white;
+  transform: translateY(-2px);
+}
+
+
