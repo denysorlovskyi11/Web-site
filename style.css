@@ -565,75 +565,54 @@ h2.section-title {
 
 
 
-
-/* Методичні матеріали ЗФПО */
-
+/* Стилі каталогу ЦОР. Основне оформлення сайту залишається у style.css. */
 .zfpo-resources {
   max-width: 790px;
   margin: 24px auto;
   padding: 0 18px;
+  color: inherit;
+  font-family: inherit;
   line-height: 1.65;
 }
-
-.zfpo-resources * {
-  box-sizing: border-box;
-}
-
-.zfpo-resources .zfpo-intro {
-  margin: 0 0 24px;
-  text-align: justify;
-}
-
+.zfpo-resources * { box-sizing: border-box; }
+.zfpo-resources .zfpo-intro { margin: 0 0 24px; text-align: justify; }
 .zfpo-resources .zfpo-item {
+  display: block;
   padding: 22px 0 26px;
+  margin: 0;
+  border: 0;
   border-bottom: 1px solid #ddd5c9;
+  background: transparent;
 }
-
 .zfpo-resources .zfpo-item h3 {
   text-align: center;
   font-size: 1.25rem;
   margin: 0 0 16px;
 }
-
-/* Блок логотипу */
 .zfpo-resources .zfpo-logo {
   width: 270px;
   max-width: 100%;
   margin: 0 auto 20px;
   padding: 20px;
-  background: #ffffff;
+  background: #fff;
   border: 2px solid #94734c;
   border-radius: 6px;
-  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.18);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, .18);
 }
-
-.zfpo-resources .zfpo-logo a {
-  display: block;
-  text-decoration: none;
-}
-
-/* Зображення логотипу */
 .zfpo-resources .zfpo-visual {
   display: block;
   width: 100%;
   height: 150px;
+  max-width: 100%;
   object-fit: contain;
   margin: 0 auto;
-  border: none;
+  border: 0;
+  border-radius: 0;
   box-shadow: none;
+  background: transparent;
 }
-
-/* Опис ресурсу */
-.zfpo-resources .zfpo-item p {
-  margin: 9px 0;
-  text-align: justify;
-}
-
-.zfpo-resources .zfpo-type {
-  font-weight: bold;
-}
-
-/* Посилання */
+.zfpo-resources .zfpo-item p { margin: 9px 0; text-align: justify; }
+.zfpo-resources .zfpo-type { font-weight: 700; }
 .zfpo-resources .zfpo-link {
   display: block;
   text-align: center;
@@ -643,55 +622,14 @@ h2.section-title {
   text-decoration: underline;
   overflow-wrap: anywhere;
 }
-
-.zfpo-resources .zfpo-link:hover {
-  color: #80551e;
-}
-
-.zfpo-resources > h2 {
-  margin: 30px 0 12px;
-  text-align: center;
-  font-size: 1.35rem;
-}
-
-.zfpo-resources .zfpo-materials {
-  margin: 16px 0;
-  padding-left: 22px;
-}
-
-.zfpo-resources .zfpo-materials li {
-  margin: 8px 0;
-}
-
-.zfpo-resources .zfpo-materials a {
-  color: #155899;
-}
-
-.zfpo-resources .zfpo-attribution {
-  font-size: 0.85rem;
-  color: #666;
-}
-
-/* Адаптація для телефонів */
+.zfpo-resources .zfpo-link:hover { color: #80551e; }
+.zfpo-resources a:focus-visible { outline: 3px solid #b37719; outline-offset: 4px; }
 @media (max-width: 600px) {
-  .zfpo-resources {
-    padding: 0 8px;
-  }
-
-  .zfpo-resources .zfpo-logo {
-    width: 230px;
-    padding: 15px;
-  }
-
-  .zfpo-resources .zfpo-visual {
-    height: 125px;
-  }
-
-  .zfpo-resources .zfpo-item p {
-    text-align: left;
-  }
+  .zfpo-resources { padding: 0 8px; }
+  .zfpo-resources .zfpo-logo { width: 230px; padding: 15px; }
+  .zfpo-resources .zfpo-visual { height: 125px; }
+  .zfpo-resources .zfpo-item p { text-align: left; }
 }
-
 
 
 
