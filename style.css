@@ -583,9 +583,7 @@ h2.section-title {
 
 
 
-/* =====================================
-   Методичні матеріали ЗФПО
-   ===================================== */
+/* Методичні матеріали ЗФПО */
 
 .zfpo-resources {
   max-width: 950px;
@@ -603,6 +601,7 @@ h2.section-title {
 .zfpo-resources .zfpo-catalog-title {
   font-size: 26px;
   text-align: center;
+  color: #003366;
   margin: 20px 0;
   font-weight: bold;
 }
@@ -615,11 +614,12 @@ h2.section-title {
   margin: 15px 0 20px;
 }
 
-/* Вступ */
+/* Вступний текст */
 
 .zfpo-resources .zfpo-intro {
   font-size: 17px;
   text-align: justify;
+  text-indent: 1.25cm;
   margin-bottom: 30px;
 }
 
@@ -627,7 +627,7 @@ h2.section-title {
 
 .zfpo-resources .zfpo-item {
   padding: 28px 0 35px;
-  border-bottom: 1px solid #c9b69d;
+  border-bottom: 1px solid #c5d5e5;
   margin-bottom: 15px;
 }
 
@@ -636,16 +636,17 @@ h2.section-title {
   margin-bottom: 0;
 }
 
-/* Назва програми */
+/* Назви програм */
 
 .zfpo-resources .zfpo-item h3 {
   font-size: 23px;
   text-align: center;
+  color: #003366;
   font-weight: bold;
   margin: 0 0 22px;
 }
 
-/* Контейнер логотипу */
+/* Рамка логотипу */
 
 .zfpo-resources .zfpo-logo {
   display: flex;
@@ -657,7 +658,7 @@ h2.section-title {
   margin: 0 auto 25px;
   padding: 20px;
   background: #ffffff;
-  border: 2px solid #94734c;
+  border: 2px solid #0b3d91;
   border-radius: 8px;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.16);
   transition: transform 0.25s ease,
@@ -676,9 +677,10 @@ h2.section-title {
   width: 100%;
   height: 100%;
   text-decoration: none;
+  background: transparent;
 }
 
-/* Зображення логотипу */
+/* Зображення логотипів */
 
 .zfpo-resources .zfpo-visual {
   display: block;
@@ -693,11 +695,12 @@ h2.section-title {
   box-shadow: none;
 }
 
-/* Опис цифрового ресурсу */
+/* Опис ресурсів та абзацні відступи */
 
 .zfpo-resources .zfpo-item p {
   font-size: 17px;
   text-align: justify;
+  text-indent: 1.25cm;
   line-height: 1.7;
   margin: 12px 0;
 }
@@ -706,30 +709,43 @@ h2.section-title {
   font-weight: bold;
 }
 
-/* Посилання на ресурс */
+/* Сині кнопки переходу */
 
-.zfpo-resources .zfpo-link {
+.zfpo-resources a.zfpo-link,
+.zfpo-resources a.zfpo-link:link,
+.zfpo-resources a.zfpo-link:visited {
   display: block;
   width: fit-content;
   max-width: 100%;
   margin: 22px auto 0;
-  padding: 10px 24px;
-  color: #ffffff;
-  background-color: #94734c;
+  padding: 12px 24px;
+  background: #0b3d91 !important;
+  color: #ffffff !important;
+  border: none !important;
   border-radius: 6px;
   text-align: center;
-  text-decoration: none;
+  text-decoration: none !important;
+  text-indent: 0;
   font-size: 16px;
   font-weight: bold;
   overflow-wrap: anywhere;
-  transition: background-color 0.25s ease,
-              transform 0.25s ease;
+  transition: background 0.3s ease,
+              transform 0.2s ease;
 }
 
-.zfpo-resources .zfpo-link:hover {
-  background-color: #735637;
-  color: #ffffff;
+/* Кнопка при наведенні */
+
+.zfpo-resources a.zfpo-link:hover {
+  background: #1356c5 !important;
+  color: #ffffff !important;
   transform: translateY(-2px);
+}
+
+/* Кнопка при натисканні */
+
+.zfpo-resources a.zfpo-link:active {
+  background: #003366 !important;
+  transform: translateY(0);
 }
 
 /* Адаптація для планшетів */
@@ -760,7 +776,6 @@ h2.section-title {
   .zfpo-resources .zfpo-item p {
     font-size: 16px;
   }
-
 }
 
 /* Адаптація для телефонів */
@@ -782,7 +797,7 @@ h2.section-title {
 
   .zfpo-resources .zfpo-intro {
     font-size: 16px;
-    text-align: left;
+    text-indent: 1.25cm;
   }
 
   .zfpo-resources .zfpo-item {
@@ -804,33 +819,15 @@ h2.section-title {
   }
 
   .zfpo-resources .zfpo-item p {
-    text-align: left;
+    text-align: justify;
+    text-indent: 1.25cm;
     font-size: 16px;
   }
 
-  .zfpo-resources .zfpo-link {
+  .zfpo-resources a.zfpo-link {
     font-size: 15px;
     padding: 10px 16px;
   }
-
-}
-
-
-/* Кнопки переходу в стилі основного сайту */
-
-.zfpo-resources .zfpo-link {
-  background-color: #0b3d91;
-  color: white;
-  border-radius: 6px;
-  text-decoration: none;
-  transition: background-color 0.3s ease,
-              transform 0.2s ease;
-}
-
-.zfpo-resources .zfpo-link:hover {
-  background-color: #1356c5;
-  color: white;
-  transform: translateY(-2px);
 }
 
 
