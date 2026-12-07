@@ -300,3 +300,12 @@
   }
 
 }
+
+
+
+/* Прозорий фон інформаційних блоків */
+
+.main .content .digital-card .digital-card-block,
+.main .content .digital-card .ktp-section {
+  background: transparent !important;
+}
