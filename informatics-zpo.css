@@ -1,299 +1,302 @@
-<!DOCTYPE html>
-<html lang="uk">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+/* =========================================
+   ІНФОРМАТИКА ЗПО
+   ========================================= */
 
-  <title>Інформатика ЗПО | Сайт вчителя інформатики</title>
+/* Основний контейнер */
 
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="informatics-zpo.css?v=4">
-</head>
-<body>
+.main .content .digital-card {
+  width: 100%;
+  max-width: 950px;
+  margin: 30px auto;
+  padding: 0 15px;
+  box-sizing: border-box;
+}
 
-  <!-- Бокова панель -->
-  <div class="sidebar">
+.digital-card * {
+  box-sizing: border-box;
+}
 
-    <img src="images/logo.png"
-         width="60"
-         height="50"
-         alt="Логотип вчителя інформатики"
-         class="sidebar-logo">
+/* Головний заголовок */
 
-    <p class="sidebar-title-text">
-      Сайт<br>вчителя<br>інформатики
-    </p>
+.digital-card > h2 {
+  font-family: "Times New Roman", serif;
+  font-size: 25px;
+  font-weight: bold;
+  color: #003366;
+  text-align: center;
+  text-indent: 0;
+  line-height: 1.4;
+  margin: 25px 0;
+}
 
-    <ul>
-      <li><a href="index.html">Головна сторінка</a></li>
-      <li><a href="about.html">Про мене</a></li>
+/* Назва професії */
 
-      <li class="has-submenu">
-        <span>Навчальні матеріали</span>
+.digital-card .digital-profession {
+  font-family: "Times New Roman", serif;
+  font-size: 19px;
+  font-weight: bold;
+  color: #222222;
+  text-align: center;
+  text-indent: 0;
+  line-height: 1.5;
+  margin: 20px 0;
+}
 
-        <ul class="submenu">
-          <li><a href="class5.html">5 клас</a></li>
-          <li><a href="class6.html">6 клас</a></li>
-          <li><a href="class7.html">7 клас</a></li>
-          <li><a href="class8.html">8 клас</a></li>
-          <li><a href="class9.html">9 клас</a></li>
-        </ul>
-      </li>
+/* Інформаційні блоки */
 
-      <li class="has-submenu">
-        <span>Для учнів</span>
+.main .content .digital-card .digital-card-block {
+  width: 100%;
+  background: #ffffff;
+  border: 2px solid #0b3d91;
+  border-radius: 8px;
+  padding: 22px 25px;
+  margin: 25px 0;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
 
-        <ul class="submenu">
-          <li><a href="students.html">Матеріали для учнів</a></li>
-          <li><a href="methodical.html">Методична скарбничка</a></li>
-          <li>
-            <a href="methodical-zfpo.html">
-              Методичні матеріали ЗФПО
-            </a>
-          </li>
-        </ul>
-      </li>
+/* Заголовки інформаційних блоків */
 
-      <li><a href="parents.html">Для батьків</a></li>
+.digital-card .digital-card-block h3 {
+  font-family: "Times New Roman", serif;
+  font-size: 21px;
+  font-weight: bold;
+  color: #003366;
+  text-align: center;
+  text-indent: 0;
+  line-height: 1.4;
+  margin: 0 0 20px;
+}
 
-      <li class="has-submenu">
-        <span>Педагогічна практика</span>
+/* Основний текст */
 
-        <ul class="submenu">
-          <li><a href="practice.html">Практика ЗЗСО</a></li>
-          <li><a href="practice-zpo.html">Практика ЗПО</a></li>
-          <li><a href="practice-zfpo.html">Практика в ЗФПО</a></li>
+.main .content .digital-card .digital-card-block p {
+  font-family: "Times New Roman", serif;
+  font-size: 18px;
+  font-weight: normal;
+  color: #222222;
+  line-height: 1.6;
+  text-align: justify !important;
+  text-indent: 1.25cm !important;
+  margin: 12px 0;
+  padding: 0;
+  overflow-wrap: break-word;
+}
 
-          <li>
-            <a href="informatics-zpo.html" class="active">
-              Інформатика ЗПО
-            </a>
-          </li>
+.digital-card .digital-card-block p:last-child {
+  margin-bottom: 0;
+}
 
-          <li>
-            <a href="informatics-zfpo.html">
-              Інформатика ЗФПО
-            </a>
-          </li>
-        </ul>
-      </li>
+/* Реквізити наказу МОН */
 
-      <li>
-        <a href="contact.html">Контактна інформація</a>
-      </li>
+.digital-card .digital-standard-info {
+  font-family: "Times New Roman", serif;
+  font-size: 16px;
+  color: #444444;
+  text-align: center !important;
+  text-indent: 0 !important;
+  margin: 15px 0 30px;
+}
 
-    </ul>
+/* =========================================
+   КНОПКИ ПЕРЕХОДУ
+   ========================================= */
 
-  </div>
+.main .content .digital-card a.digital-standard-link,
+.main .content .digital-card a.ktp-link {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin: 22px auto;
+  padding: 13px 25px;
 
-  <!-- Основна частина -->
-  <div class="main">
+  background: #0b3d91 !important;
+  color: #ffffff !important;
+  border: none !important;
+  border-radius: 6px;
 
-    <header>
-      <h1>
-        Сайт вчителя інформатики<br>
-        Орловського Дениса Михайловича
-      </h1>
-    </header>
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: bold;
+  line-height: 1.5;
 
-    <section class="content">
+  text-align: center !important;
+  text-indent: 0 !important;
+  text-decoration: none !important;
 
-      <h2 class="section-title">
-        Інформатика у закладах професійної освіти
-      </h2>
+  box-shadow: 0 3px 7px rgba(0, 0, 0, 0.15);
+  overflow-wrap: anywhere;
 
-      <!-- Аналітична картка -->
-      <div class="digital-card">
+  transition: background 0.3s ease,
+              transform 0.2s ease,
+              box-shadow 0.2s ease;
+}
 
-        <h2>
-          Аналітична картка цифрових компетентностей
-        </h2>
+/* Відвідані посилання */
 
-        <h3 class="digital-profession">
-          Професія: Слюсар із складання металевих
-          конструкцій (код 7214)
-        </h3>
+.main .content .digital-card a.digital-standard-link:visited,
+.main .content .digital-card a.ktp-link:visited {
+  background: #0b3d91 !important;
+  color: #ffffff !important;
+}
 
-        <a class="digital-standard-link"
-           href="https://mon.gov.ua/static-objects/mon/uploads/public/687/62d/f82/68762df82df76266137855.pdf"
-           target="_blank"
-           rel="noopener noreferrer">
-          Офіційний документ: Державний освітній стандарт
-        </a>
+/* Наведення курсора */
 
-        <p class="digital-standard-info">
-          Наказ МОН України від 16.06.2025 № 860
-        </p>
+.main .content .digital-card a.digital-standard-link:hover,
+.main .content .digital-card a.ktp-link:hover {
+  background: #1356c5 !important;
+  color: #ffffff !important;
+  text-decoration: none !important;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+}
 
-        <!-- Перший інформаційний блок -->
-        <div class="digital-card-block">
+/* Натискання кнопки */
 
-          <h3>
-            Ключові цифрові компетентності та вимоги
-            до знань і вмінь з ІТ, визначених у стандарті
-          </h3>
+.main .content .digital-card a.digital-standard-link:active,
+.main .content .digital-card a.ktp-link:active {
+  background: #003366 !important;
+  transform: translateY(0);
+}
 
-          <p>
-            Відповідно до Державного освітнього стандарту
-            з професії «Слюсар із складання металевих
-            конструкцій», цифрова компетентність (КК 4)
-            є важливою складовою професійної підготовки
-            кваліфікованого робітника. Вона передбачає
-            знання основних принципів функціонування
-            цифрових технологій, можливостей їх застосування,
-            особливостей роботи з програмним забезпеченням,
-            цифровими пристроями та інформаційними мережами.
-            Особлива увага приділяється вмінню здійснювати
-            пошук, опрацювання, збереження, критичне
-            оцінювання та передавання інформації, а також
-            дотриманню вимог інформаційної безпеки.
-          </p>
+/* Фокус при керуванні клавіатурою */
 
-          <p>
-            У професійній діяльності слюсаря цифрові
-            технології доцільно використовувати для роботи
-            з електронними кресленнями, схемами складання
-            металевих конструкцій, технологічними картами,
-            специфікаціями та технічною документацією.
-            Важливими є навички виконання автоматизованих
-            розрахунків, визначення потреби в матеріалах,
-            опрацювання результатів вимірювань і контролю
-            якості виготовлених деталей.
-          </p>
+.digital-card a.digital-standard-link:focus-visible,
+.digital-card a.ktp-link:focus-visible {
+  outline: 3px solid #1356c5;
+  outline-offset: 4px;
+}
 
-          <p>
-            Формування цифрової компетентності сприяє
-            розвитку технічного мислення, самостійності,
-            точності виконання професійних завдань
-            та здатності адаптуватися до технологічних
-            змін у сучасному виробничому середовищі.
-          </p>
+/* =========================================
+   КАЛЕНДАРНО-ТЕМАТИЧНЕ ПЛАНУВАННЯ
+   ========================================= */
 
-        </div>
+.digital-card .ktp-section {
+  width: 100%;
+  margin: 40px auto 25px;
+  padding: 30px 20px;
 
-        <!-- Другий інформаційний блок -->
-        <div class="digital-card-block">
+  background: #ffffff;
+  border: 2px solid #0b3d91;
+  border-radius: 8px;
 
-          <h3>
-            Перелік галузевого та прикладного програмного
-            забезпечення, необхідного для підготовки
-            кваліфікованого робітника за цією професією
-          </h3>
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
 
-          <p>
-            Для підготовки кваліфікованого слюсаря
-            із складання металевих конструкцій доцільно
-            використовувати спеціалізоване та прикладне
-            програмне забезпечення, яке забезпечує
-            інтеграцію інформаційних технологій
-            у професійну діяльність.
-          </p>
+/* Заголовок КТП */
 
-          <p>
-            Системи автоматизованого проєктування
-            AutoCAD та LibreCAD використовуються
-            для створення, редагування й опрацювання
-            технічних креслень, схем складання,
-            нанесення розмірів і визначення геометричних
-            параметрів деталей. Програмне середовище
-            FreeCAD дозволяє створювати тривимірні
-            моделі металевих конструкцій, окремих
-            деталей і складальних вузлів, сприяючи
-            розвитку просторового мислення здобувачів
-            освіти.
-          </p>
+.digital-card .ktp-section h2 {
+  font-family: "Times New Roman", serif;
+  font-size: 25px;
+  font-weight: bold;
+  color: #003366;
+  text-align: center;
+  text-indent: 0;
+  line-height: 1.4;
+  margin: 0 0 15px;
+}
 
-          <p>
-            Табличні процесори Microsoft Excel,
-            LibreOffice Calc та Google Таблиці можуть
-            застосовуватися для автоматизації розрахунків
-            маси й вартості металевих заготовок,
-            визначення кількості необхідних матеріалів,
-            складання кошторисів та аналізу результатів
-            технічних вимірювань. Текстові редактори
-            Microsoft Word і LibreOffice Writer доцільно
-            використовувати для оформлення технологічних
-            карт, інструкцій, виробничих звітів
-            та іншої професійної документації.
-          </p>
+/* Назва модуля */
 
-          <p>
-            Хмарні сервіси Google Drive та OneDrive
-            забезпечують зберігання електронних матеріалів,
-            обмін технічною документацією та організацію
-            спільної роботи над навчальними проєктами.
-            Застосування рекомендованого програмного
-            забезпечення дозволяє наблизити навчальні
-            завдання до реальних виробничих ситуацій
-            та підвищити рівень професійної підготовки
-            майбутніх кваліфікованих робітників.
-          </p>
+.digital-card .ktp-section h3 {
+  font-family: "Times New Roman", serif;
+  font-size: 19px;
+  font-weight: bold;
+  color: #222222;
+  text-align: center;
+  text-indent: 0;
+  margin: 10px 0 20px;
+}
 
-        </div>
+/* Відступ кнопки КТП */
 
-        <!-- Календарно-тематичне планування -->
-        <div class="ktp-section">
+.main .content .digital-card .ktp-section a.ktp-link {
+  margin: 20px auto 0;
+}
 
-          <h2>Календарно-тематичне планування</h2>
+/* =========================================
+   АДАПТАЦІЯ ДЛЯ ПЛАНШЕТІВ
+   ========================================= */
 
-          <h3>Модуль «Цифрова компетентність»</h3>
+@media (max-width: 768px) {
 
-          <a class="ktp-link"
-             href="https://docs.google.com/document/d/1M9RwOgm5TFhU1jJRIdYQgJO7lsKFpwZq/edit?usp=sharing&amp;ouid=117773183018764293278&amp;rtpof=true&amp;sd=true"
-             target="_blank"
-             rel="noopener noreferrer">
-            Переглянути календарно-тематичне планування
-          </a>
+  .main .content .digital-card {
+    padding: 0 10px;
+  }
 
-        </div>
+  .digital-card > h2,
+  .digital-card .ktp-section h2 {
+    font-size: 22px;
+  }
 
-      </div>
+  .digital-card .digital-profession {
+    font-size: 18px;
+  }
 
-    </section>
+  .main .content .digital-card .digital-card-block {
+    padding: 18px;
+  }
 
-    <!-- Нижній банер -->
-    <footer class="footer">
+  .digital-card .digital-card-block h3 {
+    font-size: 20px;
+  }
 
-      <div class="clock" id="clock">00:00:00</div>
-      <div class="date" id="date"></div>
+  .main .content .digital-card .digital-card-block p {
+    font-size: 17px;
+  }
 
-      <div class="contacts">
-        <p>Email: denys.orlovskyi000@gmail.com</p>
-        <p>Телефон: +380 98 317 30 30</p>
-      </div>
+  .digital-card .ktp-section {
+    padding: 25px 15px;
+  }
 
-    </footer>
+}
 
-  </div>
+/* =========================================
+   АДАПТАЦІЯ ДЛЯ ТЕЛЕФОНІВ
+   ========================================= */
 
-  <script src="js/script.js"></script>
+@media (max-width: 480px) {
 
-  <script>
+  .main .content .digital-card {
+    padding: 0 5px;
+    margin: 20px auto;
+  }
 
-    // Годинник і календар
-    function updateClock() {
+  .digital-card > h2,
+  .digital-card .ktp-section h2 {
+    font-size: 20px;
+  }
 
-      const now = new Date();
+  .digital-card .digital-profession,
+  .digital-card .ktp-section h3 {
+    font-size: 16px;
+  }
 
-      const hours = String(now.getHours()).padStart(2, '0');
-      const minutes = String(now.getMinutes()).padStart(2, '0');
-      const seconds = String(now.getSeconds()).padStart(2, '0');
+  .main .content .digital-card .digital-card-block {
+    padding: 14px;
+    margin: 20px 0;
+  }
 
-      const day = String(now.getDate()).padStart(2, '0');
-      const month = String(now.getMonth() + 1).padStart(2, '0');
-      const year = now.getFullYear();
+  .digital-card .digital-card-block h3 {
+    font-size: 18px;
+  }
 
-      document.getElementById('clock').textContent =
-        `${hours}:${minutes}:${seconds}`;
+  .main .content .digital-card .digital-card-block p {
+    font-size: 16px;
+    line-height: 1.6;
+    text-align: justify !important;
+    text-indent: 1.25cm !important;
+  }
 
-      document.getElementById('date').textContent =
-        `${day}.${month}.${year}`;
-    }
+  .main .content .digital-card a.digital-standard-link,
+  .main .content .digital-card a.ktp-link {
+    font-size: 15px;
+    padding: 12px 15px;
+  }
 
-    setInterval(updateClock, 1000);
-    updateClock();
+  .digital-card .ktp-section {
+    margin: 30px auto 20px;
+    padding: 20px 12px;
+  }
 
-  </script>
-
-</body>
-</html>
+}
