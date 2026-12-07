@@ -3,17 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>Інформатика ЗПО | Сайт вчителя інформатики</title>
 
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="informatics-zpo.css?v=4">
+  <link rel="stylesheet" href="informatics-zpo.css?v=6">
 </head>
 <body>
 
   <!-- Бокова панель -->
   <div class="sidebar">
 
-    <img src="images/logo.png" width="60" height="50"
+    <img src="images/logo.png"
+         width="60"
+         height="50"
          alt="Логотип вчителя інформатики"
          class="sidebar-logo">
 
@@ -22,6 +25,7 @@
     </p>
 
     <ul>
+
       <li><a href="index.html">Головна сторінка</a></li>
       <li><a href="about.html">Про мене</a></li>
 
@@ -76,6 +80,7 @@
       </li>
 
       <li><a href="contact.html">Контактна інформація</a></li>
+
     </ul>
 
   </div>
@@ -232,8 +237,10 @@
 
           <h2>Календарно-тематичне планування</h2>
 
+          <h3>Модуль «Цифрова компетентність»</h3>
+
           <a class="ktp-link"
-             href="https://docs.google.com/document/d/1M9RwOgm5TFhU1jJRIdYQgJO7lsKFpwZq/edit?usp=sharing&amp;ouid=117773183018764293278&amp;rtpof=true&amp;sd=true"
+             href="https://docs.google.com/document/d/1M9RwOgm5TFhU1jJRIdYQgJO7lsKFpwZq/edit?usp=sharing"
              target="_blank"
              rel="noopener noreferrer">
             Переглянути календарно-тематичне планування
@@ -270,10 +277,58 @@
           </p>
 
           <a class="ktp-link"
-             href="https://docs.google.com/document/d/185cOZX_jyuyFx6m_x1GWin_DVEYu8_mB/edit?usp=sharing&amp;ouid=117773183018764293278&amp;rtpof=true&amp;sd=true"
+             href="https://docs.google.com/document/d/185cOZX_jyuyFx6m_x1GWin_DVEYu8_mB/edit?usp=sharing"
              target="_blank"
              rel="noopener noreferrer">
             Переглянути аналітичну довідку
+          </a>
+
+        </div>
+
+        <!-- Методична картка-довідник -->
+
+        <div class="digital-card-block">
+
+          <h3>Методична картка-довідник</h3>
+
+          <p>
+            Методична картка-довідник містить рекомендації
+            щодо вибору оптимальних форм, методів та цифрових
+            засобів навчання інформатики для професії
+            «Слюсар із складання металевих конструкцій».
+            Матеріал розроблено на основі календарно-тематичного
+            планування з урахуванням професійної спрямованості
+            навчання.
+          </p>
+
+          <a href="images/metodychna-kartka.webp"
+             target="_blank"
+             rel="noopener noreferrer"
+             class="methodical-card-image-link">
+
+            <img src="images/metodychna-kartka.webp"
+                 alt="Методична картка-довідник з інформатики"
+                 class="methodical-card-image"
+                 loading="lazy">
+
+          </a>
+
+        </div>
+
+        <!-- Повний документ уроку -->
+
+        <div class="ktp-section">
+
+          <h2>
+            Повний документ уроку на тему
+            «Хмарні сховища та спільна робота»
+          </h2>
+
+          <a class="ktp-link"
+             href="ВСТАВ_ПОСИЛАННЯ_НА_ДОКУМЕНТ"
+             target="_blank"
+             rel="noopener noreferrer">
+            Переглянути документ уроку
           </a>
 
         </div>
@@ -298,12 +353,16 @@
 
   </div>
 
+  <!-- Основний JavaScript -->
+
   <script src="js/script.js"></script>
 
   <script>
+
     // Годинник і календар
 
     function updateClock() {
+
       const now = new Date();
 
       const hours = String(now.getHours()).padStart(2, '0');
@@ -319,10 +378,12 @@
 
       document.getElementById('date').textContent =
         `${day}.${month}.${year}`;
+
     }
 
     setInterval(updateClock, 1000);
     updateClock();
+
   </script>
 
 </body>
