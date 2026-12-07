@@ -3,7 +3,6 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
   <title>Інформатика ЗПО | Сайт вчителя інформатики</title>
 
   <link rel="stylesheet" href="style.css">
@@ -14,9 +13,7 @@
   <!-- Бокова панель -->
   <div class="sidebar">
 
-    <img src="images/logo.png"
-         width="60"
-         height="50"
+    <img src="images/logo.png" width="60" height="50"
          alt="Логотип вчителя інформатики"
          class="sidebar-logo">
 
@@ -78,10 +75,7 @@
         </ul>
       </li>
 
-      <li>
-        <a href="contact.html">Контактна інформація</a>
-      </li>
-
+      <li><a href="contact.html">Контактна інформація</a></li>
     </ul>
 
   </div>
@@ -102,12 +96,11 @@
         Інформатика у закладах професійної освіти
       </h2>
 
-      <!-- Аналітична картка -->
       <div class="digital-card">
 
-        <h2>
-          Аналітична картка цифрових компетентностей
-        </h2>
+        <!-- Аналітична картка цифрових компетентностей -->
+
+        <h2>Аналітична картка цифрових компетентностей</h2>
 
         <h3 class="digital-profession">
           Професія: Слюсар із складання металевих
@@ -126,6 +119,7 @@
         </p>
 
         <!-- Перший інформаційний блок -->
+
         <div class="digital-card-block">
 
           <h3>
@@ -172,6 +166,7 @@
         </div>
 
         <!-- Другий інформаційний блок -->
+
         <div class="digital-card-block">
 
           <h3>
@@ -232,6 +227,7 @@
         </div>
 
         <!-- Календарно-тематичне планування -->
+
         <div class="ktp-section">
 
           <h2>Календарно-тематичне планування</h2>
@@ -247,11 +243,49 @@
 
         </div>
 
+        <!-- Варіативні модулі курсу інформатики -->
+
+        <div class="digital-card-block">
+
+          <h3>Варіативні модулі курсу інформатики</h3>
+
+          <p>
+            Аналітична довідка присвячена дослідженню
+            принципів побудови та варіативності курсу
+            інформатики для професії «Слюсар із складання
+            металевих конструкцій». Основна увага
+            приділяється обґрунтуванню вибору варіативних
+            модулів з урахуванням специфіки професійної
+            діяльності, сучасних цифрових технологій
+            та потреб виробництва.
+          </p>
+
+          <p>
+            Метою добору варіативних модулів є узгодження
+            змісту навчання інформатики з професійно-теоретичною
+            підготовкою та виробничим навчанням,
+            формування практичних цифрових навичок,
+            розвиток технічного мислення й готовності
+            майбутніх кваліфікованих робітників до
+            використання інформаційних технологій
+            у професійній діяльності.
+          </p>
+
+          <a class="ktp-link"
+             href="https://docs.google.com/document/d/185cOZX_jyuyFx6m_x1GWin_DVEYu8_mB/edit?usp=sharing&amp;ouid=117773183018764293278&amp;rtpof=true&amp;sd=true"
+             target="_blank"
+             rel="noopener noreferrer">
+            Переглянути аналітичну довідку
+          </a>
+
+        </div>
+
       </div>
 
     </section>
 
     <!-- Нижній банер -->
+
     <footer class="footer">
 
       <div class="clock" id="clock">00:00:00</div>
@@ -269,10 +303,9 @@
   <script src="js/script.js"></script>
 
   <script>
-
     // Годинник і календар
-    function updateClock() {
 
+    function updateClock() {
       const now = new Date();
 
       const hours = String(now.getHours()).padStart(2, '0');
@@ -292,7 +325,6 @@
 
     setInterval(updateClock, 1000);
     updateClock();
-
   </script>
 
 </body>
