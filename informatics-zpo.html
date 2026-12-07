@@ -7,7 +7,7 @@
   <title>Інформатика ЗПО | Сайт вчителя інформатики</title>
 
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="digital-card.css?v=1">
+  <link rel="stylesheet" href="informatics-zpo.css?v=4">
 </head>
 <body>
 
@@ -25,9 +25,7 @@
     </p>
 
     <ul>
-
       <li><a href="index.html">Головна сторінка</a></li>
-
       <li><a href="about.html">Про мене</a></li>
 
       <li class="has-submenu">
@@ -104,8 +102,7 @@
         Інформатика у закладах професійної освіти
       </h2>
 
-      <!-- Аналітична картка цифрових компетентностей -->
-
+      <!-- Аналітична картка -->
       <div class="digital-card">
 
         <h2>
@@ -129,7 +126,6 @@
         </p>
 
         <!-- Перший інформаційний блок -->
-
         <div class="digital-card-block">
 
           <h3>
@@ -176,7 +172,6 @@
         </div>
 
         <!-- Другий інформаційний блок -->
-
         <div class="digital-card-block">
 
           <h3>
@@ -236,18 +231,30 @@
 
         </div>
 
-      </div>
+        <!-- Календарно-тематичне планування -->
+        <div class="ktp-section">
 
-      <!-- Інші навчально-методичні матеріали -->
+          <h2>Календарно-тематичне планування</h2>
+
+          <h3>Модуль «Цифрова компетентність»</h3>
+
+          <a class="ktp-link"
+             href="https://docs.google.com/document/d/1M9RwOgm5TFhU1jJRIdYQgJO7lsKFpwZq/edit?usp=sharing&amp;ouid=117773183018764293278&amp;rtpof=true&amp;sd=true"
+             target="_blank"
+             rel="noopener noreferrer">
+            Переглянути календарно-тематичне планування
+          </a>
+
+        </div>
+
+      </div>
 
     </section>
 
     <!-- Нижній банер -->
-
     <footer class="footer">
 
       <div class="clock" id="clock">00:00:00</div>
-
       <div class="date" id="date"></div>
 
       <div class="contacts">
@@ -259,14 +266,11 @@
 
   </div>
 
-  <!-- Основний JavaScript -->
-
   <script src="js/script.js"></script>
 
   <script>
 
     // Годинник і календар
-
     function updateClock() {
 
       const now = new Date();
@@ -284,7 +288,6 @@
 
       document.getElementById('date').textContent =
         `${day}.${month}.${year}`;
-
     }
 
     setInterval(updateClock, 1000);
