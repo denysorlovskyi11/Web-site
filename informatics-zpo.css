@@ -1,0 +1,199 @@
+* =========================================
+   Інформатика ЗПО
+   Аналітична картка цифрових компетентностей
+   ========================================= */
+
+.digital-card {
+  width: 100%;
+  max-width: 950px;
+  margin: 30px auto;
+  padding: 0 15px;
+  box-sizing: border-box;
+}
+
+.digital-card * {
+  box-sizing: border-box;
+}
+
+/* Головний заголовок */
+
+.digital-card > h2 {
+  font-size: 25px;
+  font-weight: bold;
+  color: #003366;
+  text-align: center;
+  line-height: 1.4;
+  margin: 25px 0;
+}
+
+/* Назва професії */
+
+.digital-card .digital-profession {
+  font-size: 19px;
+  font-weight: bold;
+  color: #222222;
+  text-align: center;
+  text-indent: 0;
+  line-height: 1.5;
+  margin: 20px 0;
+}
+
+/* Кнопка переходу до державного стандарту */
+
+.digital-card a.digital-standard-link,
+.digital-card a.digital-standard-link:link,
+.digital-card a.digital-standard-link:visited {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin: 20px auto;
+  padding: 12px 24px;
+  background: #0b3d91 !important;
+  color: #ffffff !important;
+  border: none !important;
+  border-radius: 6px;
+  text-align: center;
+  text-decoration: none !important;
+  text-indent: 0;
+  font-size: 16px;
+  font-weight: bold;
+  line-height: 1.5;
+  transition: background 0.3s ease,
+              transform 0.2s ease;
+}
+
+.digital-card a.digital-standard-link:hover {
+  background: #1356c5 !important;
+  color: #ffffff !important;
+  transform: translateY(-2px);
+}
+
+.digital-card a.digital-standard-link:active {
+  background: #003366 !important;
+  transform: translateY(0);
+}
+
+/* Реквізити наказу МОН */
+
+.digital-card .digital-standard-info {
+  font-size: 16px;
+  color: #444444;
+  text-align: center;
+  text-indent: 0;
+  margin: 15px 0 30px;
+}
+
+/* Інформаційні блоки */
+
+.digital-card .digital-card-block {
+  width: 100%;
+  background-color: #ffffff;
+  border: 2px solid #0b3d91;
+  border-radius: 8px;
+  padding: 22px 25px;
+  margin: 25px 0;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Заголовки інформаційних блоків */
+
+.digital-card .digital-card-block h3 {
+  font-family: "Times New Roman", serif;
+  font-size: 21px;
+  font-weight: bold;
+  color: #003366;
+  text-align: center;
+  text-indent: 0;
+  line-height: 1.4;
+  margin: 0 0 20px;
+}
+
+/* Основний текст */
+
+.digital-card .digital-card-block p {
+  font-family: "Times New Roman", serif;
+  font-size: 18px;
+  font-weight: normal;
+  color: #222222;
+  text-align: justify;
+  text-indent: 1.25cm;
+  line-height: 1.6;
+  margin: 12px 0;
+  padding: 0;
+  overflow-wrap: break-word;
+}
+
+.digital-card .digital-card-block p:last-child {
+  margin-bottom: 0;
+}
+
+/* Адаптація для планшетів */
+
+@media (max-width: 768px) {
+
+  .digital-card {
+    padding: 0 10px;
+  }
+
+  .digital-card > h2 {
+    font-size: 22px;
+  }
+
+  .digital-card .digital-profession {
+    font-size: 18px;
+  }
+
+  .digital-card .digital-card-block {
+    padding: 18px;
+  }
+
+  .digital-card .digital-card-block h3 {
+    font-size: 20px;
+  }
+
+  .digital-card .digital-card-block p {
+    font-size: 17px;
+  }
+
+}
+
+/* Адаптація для мобільних пристроїв */
+
+@media (max-width: 480px) {
+
+  .digital-card {
+    padding: 0 5px;
+    margin: 20px auto;
+  }
+
+  .digital-card > h2 {
+    font-size: 20px;
+  }
+
+  .digital-card .digital-profession {
+    font-size: 16px;
+  }
+
+  .digital-card .digital-card-block {
+    padding: 14px;
+    margin: 20px 0;
+  }
+
+  .digital-card .digital-card-block h3 {
+    font-size: 18px;
+  }
+
+  .digital-card .digital-card-block p {
+    font-size: 16px;
+    text-align: justify;
+    text-indent: 1.25cm;
+  }
+
+  .digital-card a.digital-standard-link {
+    font-size: 15px;
+    padding: 10px 15px;
+  }
+
+}
+
+/* Кінець стилів аналітичної картки */
