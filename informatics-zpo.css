@@ -42,11 +42,25 @@
   margin: 20px 0;
 }
 
-/* Інформаційні блоки */
+/* Реквізити наказу МОН */
 
-.main .content .digital-card .digital-card-block {
+.digital-card .digital-standard-info {
+  font-family: "Times New Roman", serif;
+  font-size: 16px;
+  color: #444444;
+  text-align: center !important;
+  text-indent: 0 !important;
+  margin: 15px 0 30px;
+}
+
+/* =========================================
+   ІНФОРМАЦІЙНІ БЛОКИ
+   ========================================= */
+
+.main .content .digital-card .digital-card-block,
+.main .content .digital-card .ktp-section {
   width: 100%;
-  background: #ffffff;
+  background: transparent !important;
   border: 2px solid #0b3d91;
   border-radius: 8px;
   padding: 22px 25px;
@@ -67,7 +81,7 @@
   margin: 0 0 20px;
 }
 
-/* Основний текст */
+/* Основний текст та абзацні відступи */
 
 .main .content .digital-card .digital-card-block p {
   font-family: "Times New Roman", serif;
@@ -86,23 +100,14 @@
   margin-bottom: 0;
 }
 
-/* Реквізити наказу МОН */
-
-.digital-card .digital-standard-info {
-  font-family: "Times New Roman", serif;
-  font-size: 16px;
-  color: #444444;
-  text-align: center !important;
-  text-indent: 0 !important;
-  margin: 15px 0 30px;
-}
-
 /* =========================================
    КНОПКИ ПЕРЕХОДУ
    ========================================= */
 
 .main .content .digital-card a.digital-standard-link,
-.main .content .digital-card a.ktp-link {
+.main .content .digital-card a.ktp-link,
+.main .content .digital-card a.digital-standard-link:visited,
+.main .content .digital-card a.ktp-link:visited {
   display: block;
   width: fit-content;
   max-width: 100%;
@@ -111,6 +116,7 @@
 
   background: #0b3d91 !important;
   color: #ffffff !important;
+
   border: none !important;
   border-radius: 6px;
 
@@ -129,14 +135,6 @@
   transition: background 0.3s ease,
               transform 0.2s ease,
               box-shadow 0.2s ease;
-}
-
-/* Відвідані посилання */
-
-.main .content .digital-card a.digital-standard-link:visited,
-.main .content .digital-card a.ktp-link:visited {
-  background: #0b3d91 !important;
-  color: #ffffff !important;
 }
 
 /* Наведення курсора */
@@ -158,32 +156,27 @@
   transform: translateY(0);
 }
 
-/* Фокус при керуванні клавіатурою */
+/* Керування клавіатурою */
 
 .digital-card a.digital-standard-link:focus-visible,
-.digital-card a.ktp-link:focus-visible {
+.digital-card a.ktp-link:focus-visible,
+.digital-card a.methodical-card-image-link:focus-visible {
   outline: 3px solid #1356c5;
   outline-offset: 4px;
 }
 
 /* =========================================
    КАЛЕНДАРНО-ТЕМАТИЧНЕ ПЛАНУВАННЯ
+   ТА ПОВНИЙ ДОКУМЕНТ УРОКУ
    ========================================= */
 
-.digital-card .ktp-section {
-  width: 100%;
-  margin: 40px auto 25px;
+.main .content .digital-card .ktp-section {
+  margin: 30px auto;
   padding: 30px 20px;
-
-  background: #ffffff;
-  border: 2px solid #0b3d91;
-  border-radius: 8px;
-
   text-align: center;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
 }
 
-/* Заголовок КТП */
+/* Заголовки розділів */
 
 .digital-card .ktp-section h2 {
   font-family: "Times New Roman", serif;
@@ -196,7 +189,7 @@
   margin: 0 0 15px;
 }
 
-/* Назва модуля */
+/* Підзаголовки */
 
 .digital-card .ktp-section h3 {
   font-family: "Times New Roman", serif;
@@ -208,10 +201,56 @@
   margin: 10px 0 20px;
 }
 
-/* Відступ кнопки КТП */
+/* Відступ кнопки */
 
 .main .content .digital-card .ktp-section a.ktp-link {
   margin: 20px auto 0;
+}
+
+/* =========================================
+   МЕТОДИЧНА КАРТКА-ДОВІДНИК
+   ========================================= */
+
+/* Контейнер зображення */
+
+.main .content .digital-card a.methodical-card-image-link {
+  display: block;
+  width: 100%;
+  max-width: 850px;
+  margin: 25px auto 10px;
+  padding: 0;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  text-decoration: none !important;
+}
+
+/* Зображення методичної картки */
+
+.main .content .digital-card img.methodical-card-image {
+  display: block;
+  width: 100%;
+  max-width: 850px;
+  height: auto;
+  object-fit: contain;
+  margin: 0 auto;
+  padding: 0;
+
+  border: 2px solid #0b3d91;
+  border-radius: 6px;
+
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+
+  box-sizing: border-box;
+  cursor: zoom-in;
+
+  transition: transform 0.3s ease;
+}
+
+/* Збільшення зображення при наведенні */
+
+.digital-card .methodical-card-image:hover {
+  transform: scale(1.01);
 }
 
 /* =========================================
@@ -245,14 +284,19 @@
     font-size: 17px;
   }
 
-  .digital-card .ktp-section {
+  .main .content .digital-card .ktp-section {
     padding: 25px 15px;
+  }
+
+  .digital-card .methodical-card-image {
+    width: 100%;
+    height: auto;
   }
 
 }
 
 /* =========================================
-   АДАПТАЦІЯ ДЛЯ ТЕЛЕФОНІВ
+   АДАПТАЦІЯ ДЛЯ МОБІЛЬНИХ ПРИСТРОЇВ
    ========================================= */
 
 @media (max-width: 480px) {
@@ -294,18 +338,19 @@
     padding: 12px 15px;
   }
 
-  .digital-card .ktp-section {
-    margin: 30px auto 20px;
+  .main .content .digital-card .ktp-section {
+    margin: 25px auto 20px;
     padding: 20px 12px;
+  }
+
+  .digital-card .methodical-card-image-link {
+    margin: 15px auto 5px;
+  }
+
+  .digital-card .methodical-card-image:hover {
+    transform: none;
   }
 
 }
 
-
-
-/* Прозорий фон інформаційних блоків */
-
-.main .content .digital-card .digital-card-block,
-.main .content .digital-card .ktp-section {
-  background: transparent !important;
-}
+/* Кінець стилів сторінки Інформатика ЗПО */
