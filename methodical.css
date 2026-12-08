@@ -1,0 +1,160 @@
+=========================================
+   МЕТОДИЧНА СКАРБНИЧКА
+   ========================================= */
+
+/* Основний контейнер */
+
+.main .content .methodical-material {
+  width: 100%;
+  max-width: 950px;
+  margin: 35px auto;
+  padding: 20px;
+  box-sizing: border-box;
+
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+
+  text-align: center;
+}
+
+/* Заголовок */
+
+.methodical-material h2 {
+  font-family: "Times New Roman", serif;
+  font-size: 25px;
+  font-weight: bold;
+  color: #003366;
+  text-align: center;
+  text-indent: 0;
+  line-height: 1.4;
+  margin: 0 0 25px;
+}
+
+/* Контейнер зображення */
+
+.main .content .methodical-material a.methodical-image-link {
+  display: block;
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 0;
+
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  text-decoration: none !important;
+}
+
+/* Зображення */
+
+.main .content .methodical-material img.methodical-image {
+  display: block;
+  width: 100%;
+  max-width: 850px;
+  height: auto;
+  object-fit: contain;
+  margin: 0 auto;
+  padding: 0;
+
+  border: 2px solid #0b3d91;
+  border-radius: 6px;
+
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+
+  box-sizing: border-box;
+  cursor: zoom-in;
+  transition: transform 0.3s ease;
+}
+
+/* Збільшення зображення при наведенні */
+
+.methodical-material .methodical-image:hover {
+  transform: scale(1.01);
+}
+
+/* Синя кнопка переходу */
+
+.main .content .methodical-material a.methodical-button,
+.main .content .methodical-material a.methodical-button:visited {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin: 25px auto 0;
+  padding: 13px 25px;
+  box-sizing: border-box;
+
+  background: #0b3d91 !important;
+  color: #ffffff !important;
+
+  border: none !important;
+  border-radius: 6px;
+
+  font-size: 16px;
+  font-weight: bold;
+  line-height: 1.5;
+
+  text-align: center !important;
+  text-indent: 0 !important;
+  text-decoration: none !important;
+
+  box-shadow: 0 3px 7px rgba(0, 0, 0, 0.15);
+
+  overflow-wrap: anywhere;
+
+  transition: background 0.3s ease,
+              transform 0.2s ease;
+}
+
+/* Наведення курсора */
+
+.main .content .methodical-material a.methodical-button:hover {
+  background: #1356c5 !important;
+  color: #ffffff !important;
+  transform: translateY(-2px);
+}
+
+/* Натискання кнопки */
+
+.main .content .methodical-material a.methodical-button:active {
+  background: #003366 !important;
+  transform: translateY(0);
+}
+
+/* Керування клавіатурою */
+
+.methodical-material a:focus-visible {
+  outline: 3px solid #1356c5;
+  outline-offset: 4px;
+}
+
+/* Адаптація для мобільних пристроїв */
+
+@media (max-width: 600px) {
+
+  .main .content .methodical-material {
+    margin: 20px auto;
+    padding: 10px;
+  }
+
+  .methodical-material h2 {
+    font-size: 21px;
+  }
+
+  .main .content .methodical-material img.methodical-image {
+    width: 100%;
+    height: auto;
+  }
+
+  .main .content .methodical-material a.methodical-button {
+    font-size: 15px;
+    padding: 12px 18px;
+  }
+
+  .methodical-material .methodical-image:hover {
+    transform: none;
+  }
+
+}
+
+/* Кінець стилів методичної скарбнички */
