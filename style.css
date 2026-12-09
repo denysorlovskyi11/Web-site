@@ -831,3 +831,107 @@ h2.section-title {
 }
 
 
+
+
+/* =========================================
+   МАТЕРІАЛИ ПЕДАГОГІЧНОЇ ПРАКТИКИ
+   ========================================= */
+
+.main .content .practice-materials {
+    width: 100%;
+    max-width: 950px;
+    margin: 30px auto;
+    padding: 0 15px;
+    box-sizing: border-box;
+}
+
+/* Інформаційний блок із рамкою */
+
+.main .content .practice-block {
+    width: 100%;
+    box-sizing: border-box;
+    background: transparent;
+    border: 2px solid #0b3d91;
+    border-radius: 8px;
+    padding: 22px 25px;
+    margin: 25px 0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Заголовок інформаційного блоку */
+
+.main .content .practice-block h3 {
+    font-family: "Times New Roman", serif;
+    font-size: 21px;
+    font-weight: bold;
+    color: #003366;
+    text-align: center;
+    text-indent: 0;
+    line-height: 1.4;
+    margin: 0 0 20px;
+}
+
+/* Основний текст */
+
+.main .content .practice-block p {
+    font-family: "Times New Roman", serif;
+    font-size: 18px;
+    font-weight: normal;
+    color: #222222;
+    line-height: 1.6;
+    text-align: justify;
+    text-indent: 1.25cm;
+    margin: 12px 0;
+    padding: 0;
+    overflow-wrap: break-word;
+}
+
+.main .content .practice-block p:last-child {
+    margin-bottom: 0;
+}
+
+/* Адаптація для планшетів */
+
+@media (max-width: 768px) {
+
+    .main .content .practice-materials {
+        padding: 0 10px;
+    }
+
+    .main .content .practice-block {
+        padding: 18px;
+    }
+
+    .main .content .practice-block h3 {
+        font-size: 20px;
+    }
+
+    .main .content .practice-block p {
+        font-size: 17px;
+    }
+}
+
+/* Адаптація для мобільних пристроїв */
+
+@media (max-width: 480px) {
+
+    .main .content .practice-materials {
+        padding: 0 5px;
+        margin: 20px auto;
+    }
+
+    .main .content .practice-block {
+        padding: 14px;
+        margin: 20px 0;
+    }
+
+    .main .content .practice-block h3 {
+        font-size: 18px;
+    }
+
+    .main .content .practice-block p {
+        font-size: 16px;
+    }
+}
+
+
