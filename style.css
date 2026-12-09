@@ -934,4 +934,33 @@ h2.section-title {
     }
 }
 
+/* Фотографії педагогічної практики */
+
+.practice-photo {
+    width: 100%;
+    margin: 25px auto;
+    padding: 0;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.practice-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 2px solid #0b3d91;
+    border-radius: 8px;
+    box-sizing: border-box;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.practice-photo figcaption {
+    font-family: "Times New Roman", serif;
+    font-size: 16px;
+    font-style: italic;
+    color: #555;
+    line-height: 1.5;
+    margin-top: 10px;
+}
+
 
