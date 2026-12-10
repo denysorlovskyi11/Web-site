@@ -995,12 +995,13 @@ h2.section-title {
 
 
 
-* Компактні картки матеріалів практики */
+/* Компактні картки матеріалів практики */
 
-.practice-cards {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+.practice-materials .practice-cards {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
     gap: 12px;
+    width: 100%;
     margin: 25px 0;
 }
 
@@ -1013,6 +1014,9 @@ h2.section-title {
     border-radius: 8px;
     padding: 12px;
     min-height: 105px;
+    min-width: 0;
+    width: 100%;
+    margin: 0;
     box-sizing: border-box;
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.06);
 }
@@ -1042,28 +1046,6 @@ h2.section-title {
 
 .practice-card .practice-button:hover {
     background: #062b69;
-}
-
-@media (max-width: 768px) {
-    .practice-cards {
-        grid-template-columns: 1fr;
-    }
-}
-/* Горизонтальне розташування карток практики */
-
-.practice-materials .practice-cards {
-    display: grid !important;
-    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
-    gap: 15px;
-    width: 100%;
-    margin: 25px 0;
-}
-
-.practice-materials .practice-card {
-    width: 100%;
-    min-width: 0;
-    margin: 0;
-    box-sizing: border-box;
 }
 
 /* Адаптація для мобільних телефонів */
