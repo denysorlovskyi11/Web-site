@@ -1049,3 +1049,27 @@ h2.section-title {
         grid-template-columns: 1fr;
     }
 }
+/* Горизонтальне розташування карток практики */
+
+.practice-materials .practice-cards {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 15px;
+    width: 100%;
+    margin: 25px 0;
+}
+
+.practice-materials .practice-card {
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* Адаптація для мобільних телефонів */
+
+@media (max-width: 600px) {
+    .practice-materials .practice-cards {
+        grid-template-columns: 1fr !important;
+    }
+}
